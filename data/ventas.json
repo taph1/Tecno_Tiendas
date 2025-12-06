@@ -1,0 +1,164 @@
+[
+  {
+    "apellido_cliente": "Dumas",
+    "nombre_cliente": "Alexandre",
+    "tienda": "Barcelona",
+    "compras": [
+      {
+        "tipo": "Ordenador",
+        "nombre_producto": "15-fd0045ns",
+        "precio": 699,
+        "marca": "HP",
+        "id": "compra_1_1_miul3g7d7hpcboh9957"
+      },
+      {
+        "tipo": "Monitor",
+        "nombre_producto": "RD280U",
+        "precio": 599,
+        "marca": "BenQ",
+        "id": "compra_1_2_miul3g7dfacc7bij4bo"
+      },
+      {
+        "tipo": "SSD",
+        "nombre_producto": "980 Pro",
+        "precio": 187,
+        "marca": "Samsung",
+        "id": "compra_1_3_miul3g7d68h57qwx5nb"
+      },
+      {
+        "tipo": "Movil",
+        "nombre_producto": "Galaxy s24 256GB",
+        "precio": 688,
+        "marca": "Samsung",
+        "id": "compra_1_4_miul3g7dxg5avdle0qi"
+      }
+    ],
+    "id": "cliente_1_miul3g7dlx2di214vo8"
+  },
+  {
+    "apellido_cliente": "Asimov",
+    "nombre_cliente": "Isaac",
+    "tienda": "Badalona",
+    "compras": [
+      {
+        "tipo": "Monitor",
+        "nombre_producto": "RD240Q",
+        "precio": 499,
+        "marca": "BenQ",
+        "id": "compra_2_1_miul3g7dr84sd7p2g2p"
+      }
+    ],
+    "id": "cliente_2_miul3g7da7p0ks3bdlv"
+  },
+  {
+    "apellido_cliente": "Lem",
+    "nombre_cliente": "Stanislaw",
+    "tienda": "Badalona",
+    "compras": [
+      {
+        "tipo": "Monitor",
+        "nombre_producto": "S2722QC",
+        "precio": 379,
+        "marca": "Dell",
+        "id": "compra_3_1_miul3g7d8vd2ibcj8h"
+      },
+      {
+        "tipo": "Movil",
+        "nombre_producto": "Galaxy s24 256GB",
+        "precio": 688,
+        "marca": "Samsung",
+        "id": "compra_3_2_miul3g7d5gubu4k4v1k"
+      }
+    ],
+    "id": "cliente_3_miul3g7dkgwlrwr9wz"
+  },
+  {
+    "apellido_cliente": "K. Le Guin",
+    "nombre_cliente": "Ursula",
+    "tienda": "Hospitalet",
+    "compras": [
+      {
+        "tipo": "Monitor",
+        "nombre_producto": "S2722QC",
+        "precio": 379,
+        "marca": "Dell",
+        "id": "compra_4_1_miul3g7dvqy3wni1v0l"
+      },
+      {
+        "tipo": "SSD",
+        "nombre_producto": "980 Pro",
+        "precio": 187,
+        "marca": "Samsung",
+        "id": "compra_4_2_miul3g7d5yglwz2q4py"
+      }
+    ],
+    "id": "cliente_4_miul3g7dvxerirvgvi"
+  },
+  {
+    "apellido_cliente": "Shelley",
+    "nombre_cliente": "Mary",
+    "tienda": "Barcelona",
+    "compras": [
+      {
+        "tipo": "Movil",
+        "nombre_producto": "Galaxy s24 256GB",
+        "precio": 688,
+        "marca": "Samsung",
+        "id": "compra_5_1_miul3g7d4ai8i90ehqe"
+      }
+    ],
+    "id": "cliente_5_miul3g7dh5b32qfqmrd"
+  },
+  {
+    "apellido_cliente": "Orwell",
+    "nombre_cliente": "George",
+    "tienda": "Barcelona",
+    "compras": [
+      {
+        "tipo": "SSD",
+        "nombre_producto": "980 Pro",
+        "precio": 187,
+        "marca": "Samsung",
+        "id": "compra_6_1_miul3g7d3lotol4fwya"
+      }
+    ],
+    "id": "cliente_6_miul3g7dj6sfxmstk3"
+  },
+  {
+    "apellido_cliente": "Swift",
+    "nombre_cliente": "Jonathan",
+    "tienda": "Hospitalet",
+    "compras": [
+      {
+        "tipo": "Ordenador",
+        "nombre_producto": "15-fd0045ns",
+        "precio": 699,
+        "marca": "HP",
+        "id": "compra_7_1_miul3g7d6akk67m2hy"
+      }
+    ],
+    "id": "cliente_7_miul3g7duobs331u0dr"
+  },
+  {
+    "apellido_cliente": "Beard",
+    "nombre_cliente": "Mary",
+    "tienda": "Badalona",
+    "compras": [
+      {
+        "tipo": "Ordenador",
+        "nombre_producto": "15-fd0045ns",
+        "precio": 699,
+        "marca": "HP",
+        "id": "compra_8_1_miul3g7dhjehp1fbvu5"
+      }
+    ],
+    "id": "cliente_8_miul3g7dle66guxo79"
+  },
+  {
+    "id": "miul407wioj8h9mk4m",
+    "nombre_cliente": "Test",
+    "apellido_cliente": "User",
+    "tienda": "Barcelona",
+    "compras": []
+  }
+]

@@ -1,9 +1,11 @@
 const express = require('express');
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
+require('dotenv').config();
 
 const app = express();
-const port = 4000;
+const port = process.env.PORT || 4000;
 
 // Ruta correcta al archivo 'ventas.json' en la carpeta 'data'
 const ventasFilePath = path.join(__dirname, 'data', 'ventas.json');
@@ -13,6 +15,31 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 // Middleware para manejar respuestas JSON
 app.use(express.json());
+
+// Leer es público, pero crear, modificar o borrar necesita la contraseña de la
+// variable de entorno ADMIN_PASSWORD (usuario: admin).
+// Si la variable no existe, la API es de solo lectura.
+const iguales = (a, b) => {
+  const hash = (texto) => crypto.createHash('sha256').update(texto).digest();
+  return crypto.timingSafeEqual(hash(a), hash(b));
+};
+
+app.use('/api', (req, res, next) => {
+  if (['GET', 'HEAD', 'OPTIONS'].includes(req.method)) return next();
+
+  const password = process.env.ADMIN_PASSWORD;
+  if (!password) {
+    return res.status(403).json({ error: 'Modo demostración: la API es de solo lectura.' });
+  }
+
+  const [tipo, credenciales = ''] = (req.headers.authorization || '').split(' ');
+  const recibido = Buffer.from(credenciales, 'base64').toString();
+  if (tipo !== 'Basic' || !iguales(recibido, `admin:${password}`)) {
+    res.set('WWW-Authenticate', 'Basic realm="Tecno Tiendas", charset="UTF-8"');
+    return res.status(401).json({ error: 'Usuario o contraseña incorrectos.' });
+  }
+  next();
+});
 
 // Helper function para leer datos del archivo
 const readData = () => {

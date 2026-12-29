@@ -18,10 +18,10 @@
         <li>
           <span
             ><a
-              href="http://localhost:4000/api"
+              href="/api"
               target="_blank"
               rel="noopener noreferrer"
-              >http://localhost:4000/api</a
+              >/api</a
             >
           </span>
           : Devuelve la lista completa de clientes ordenados alfabéticamente por
@@ -30,61 +30,61 @@
         <li>
           <span
             ><a
-              href="http://localhost:4000/api/tienda/Hospitalet"
+              href="/api/tienda/Hospitalet"
               target="_blank"
               rel="noopener noreferrer"
-              >http://localhost:4000/api/tienda/[ciudad de la tienda]</a
+              >/api/tienda/[ciudad de la tienda]</a
             >
           </span>
           : Devuelve la lista de las compras realizadas en la tienda indicada.
           Por ejemplo :
-          <span>http://localhost:4000/api/tienda/Hospitalet</span>
+          <span>/api/tienda/Hospitalet</span>
         </li>
         <li>
           <span
             ><a
-              href="http://localhost:4000/api/apellido_nombre/Dumas/Alexandre"
+              href="/api/apellido_nombre/Dumas/Alexandre"
               target="_blank"
               rel="noopener noreferrer"
-            >http://localhost:4000/api/apellido_nombre/[apellido del cliente]/[nombre del
+            >/api/apellido_nombre/[apellido del cliente]/[nombre del
             cliente]
           </a>
             </span
           >
           : Devuelve la lista de los clientes con el nombre y apellido indicado.
           Por ejemplo :
-          <span>http://localhost:4000/api/apellido_nombre/Dumas/Alexandre</span>
+          <span>/api/apellido_nombre/Dumas/Alexandre</span>
         </li>
         <li>
           <span
             > <a
-              href="http://localhost:4000/api/apellido/Asimov?nombre=Is"
+              href="/api/apellido/Asimov?nombre=Is"
               target="_blank"
               rel="noopener noreferrer"
-            >http://localhost:4000/api/apellido/apellido?nombre=[primeras letras del nombre del
+            >/api/apellido/[apellido del cliente]?nombre=[primeras letras del nombre del
             cliente]
           </a>
           </span
           >
           : Devuelve la lista de los clientes con el apellido y primeras letras
           del nombre indicado. Por ejemplo :
-          <span>http://localhost:4000/api/nombre/Asimov?nombre=Is</span>
+          <span>/api/apellido/Asimov?nombre=Is</span>
           <p>
-            Si no se introduce la búsqueda del nombre se mostrar el siguiente
+            Si no se introduce la búsqueda del nombre se mostrará el siguiente
             mensaje: <span>"Falta el parámetro nombre"</span> 
           </p>
         </li>
         <li>
           <span><a
-              href="http://localhost:4000/api/marca/Samsung"
+              href="/api/marca/Samsung"
               target="_blank"
               rel="noopener noreferrer"
-            >http://localhost:4000/api/marca/[nombre de la marca]
+            >/api/marca/[nombre de la marca]
           </a>
           </span>
           : Devuelve la lista de los productos comprados de esa marca. Por
           ejemplo :
-          <span>http://localhost:4000/api/marca/Samsung</span>
+          <span>/api/marca/Samsung</span>
         </li>
       </ul>
     </main>
